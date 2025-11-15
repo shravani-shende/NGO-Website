@@ -1,0 +1,375 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", serif;
+}
+
+body {
+  line-height: 1.6;
+  background-color: white;
+  color: #724371;
+}
+
+.container-div {
+  width: 80%;
+  margin: 0 auto;
+}
+
+/* Header styles */
+header {
+  /* background-color: #333; */
+  background-image: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)
+    ),
+    url(https://akm-img-a-in.tosshub.com/indiatoday/images/story/202407/how-to-start-an-ngo-175922739-16x9_0.jpg?VersionId=buesIO_jv.Z1G3PFC7JPztLdZ8qtdHUA);
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: #fff;
+  padding: 20px 0;
+}
+
+header h1 {
+  text-align: center;
+  font-size: 60px;
+}
+
+header nav ul {
+  display: flex;
+  justify-content: center;
+  list-style-type: none;
+}
+
+header nav ul li {
+  margin: 0 15px;
+}
+
+header nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+header nav ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Intro Section */
+#intro {
+  background-color: #eaf0f5;
+  padding: 50px 0;
+  text-align: center;
+}
+
+#intro h2 {
+  font-size: 32px;
+  color: #333;
+}
+
+#intro p {
+  font-size: 18px;
+  color: #734e71;
+}
+
+/* Services Section */
+#services {
+  padding: 50px 0;
+  text-align: center;
+}
+
+#services h2 {
+  font-size: 36px;
+  margin-bottom: 30px;
+  color: #343318;
+}
+
+.service {
+  margin-bottom: 30px;
+}
+
+.service h3 {
+  font-size: 28px;
+  color: #000000;
+  margin-bottom: 15px;
+}
+
+.service p {
+  font-size: 20px;
+  color: #000000;
+}
+
+/* Contact Section */
+#contact {
+  background-color: #e0f7fa;
+  padding: 50px 0;
+  text-align: center;
+}
+
+#contact h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+#contact p {
+  font-size: 18px;
+  color: #000000;
+}
+
+#contact a {
+  color: #00796b;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer Section */
+footer {
+  background-color: #333;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+}
+
+footer p {
+  font-size: 14px;
+}
+.service img {
+  height: 200px;
+  width: 400px;
+  border-radius: 20px;
+}
+.logo-footer {
+  width: 200px;
+  height: 160px;
+  background-color: blanchedalmond;
+  border-radius: 20px;
+}
+.logo-footer img {
+  width: 200px;
+  height: 160px;
+  mix-blend-mode: multiply;
+}
+.main-footer {
+  display: flex;
+  justify-content: space-around;
+}
+/* footer {
+  background-color: rgb(29, 29, 53);
+  height: 100%;
+  padding-top: 50px;
+  padding-bottom: 20px;
+}
+footer p {
+  color: white;
+  font-size: 22px;
+} */
+.logo-footer {
+  width: 200px;
+  height: 160px;
+  background-color: blanchedalmond;
+  border-radius: 20px;
+}
+.logo-footer img {
+  width: 200px;
+  height: 160px;
+  mix-blend-mode: multiply;
+}
+.main-footer {
+  display: flex;
+  justify-content: space-around;
+}
+footer {
+  background-color: rgb(29, 29, 53);
+  height: 100%;
+  padding-top: 50px;
+  padding-bottom: 20px;
+}
+footer p {
+  color: white;
+  font-size: 22px;
+}
+.quick-links li,
+a {
+  list-style-type: none;
+  color: rgba(255, 255, 255, 0.641);
+  text-decoration: none;
+}
+.updates {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.updates input {
+  width: 400px;
+  height: 40px;
+  border-radius: 5px;
+  padding: 20px;
+}
+.donet-button1 {
+  width: 200px;
+  height: 40px;
+  font-size: 22px;
+  border-radius: 5px;
+  background-color: red;
+  border: none;
+}
+.icons {
+  width: 300px;
+  margin: auto;
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.icons i {
+  font-size: 25px;
+  text-align: center;
+  color: black;
+}
+.links {
+  width: 310px;
+  margin: auto;
+  text-align: center;
+}
+.links a {
+  text-decoration: none;
+  color: rgba(255, 0, 0, 0.54);
+}
+.last-line {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.555);
+  text-align: center;
+}
+.quick-links li,
+a {
+  list-style-type: none;
+  color: rgba(255, 255, 255, 0.641);
+  text-decoration: none;
+}
+.updates {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.updates input {
+  width: 400px;
+  height: 40px;
+  border-radius: 5px;
+  padding: 20px;
+}
+.donet-button1 {
+  width: 200px;
+  height: 40px;
+  font-size: 22px;
+  border-radius: 5px;
+  background-color: red;
+  border: none;
+}
+.icons {
+  width: 300px;
+  margin: auto;
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.icons i {
+  font-size: 25px;
+  text-align: center;
+  color: black;
+}
+.links {
+  width: 310px;
+  margin: auto;
+  text-align: center;
+}
+.links a {
+  text-decoration: none;
+  color: rgba(255, 0, 0, 0.54);
+}
+.last-line {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.555);
+  text-align: center;
+}
+/* Media Query for Tablets */
+@media (max-width: 768px) {
+  /* Header */
+  header h1 {
+    font-size: 40px;
+  }
+
+  header nav ul {
+    flex-direction: column;
+  }
+
+  header nav ul li {
+    margin: 10px 0;
+  }
+
+  /* Intro Section */
+  #intro h2 {
+    font-size: 28px;
+  }
+
+  #intro p {
+    font-size: 16px;
+  }
+
+  /* Services Section */
+  #services h2 {
+    font-size: 28px;
+  }
+
+  .service {
+    margin-bottom: 20px;
+  }
+
+  .service h3 {
+    font-size: 24px;
+  }
+
+  .service p {
+    font-size: 18px;
+  }
+
+  /* Contact Section */
+  #contact h2 {
+    font-size: 28px;
+  }
+
+  #contact p {
+    font-size: 16px;
+  }
+
+  /* Footer Section */
+  .logo-footer {
+    display: none;
+  }
+  .main-footer {
+    width: 300px;
+    flex-direction: column;
+    margin: auto;
+    gap: 20px;
+  }
+  .updates input {
+    width: 290px;
+    height: 40px;
+    border-radius: 5px;
+    padding: 20px;
+  }
+
+  /* Service Image */
+  .service img {
+    width: 100%;
+    height: auto;
+  }
+}

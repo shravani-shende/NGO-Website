@@ -1,0 +1,323 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", serif;
+}
+html,
+body {
+  overflow-x: hidden;
+}
+
+.background {
+  background-image: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)
+    ),
+    url(https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y2hpbGRyZW58ZW58MHx8MHx8fDA%3D);
+  background-size: cover;
+  background-repeat: no-repeat;
+  /* width: 100%; */
+  height: 380px;
+  color: white;
+  font-size: 50px;
+  text-align: center;
+  padding: 90px 0;
+  width: 100%;
+}
+
+.main {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start; /* Align items vertically */
+  justify-content: space-evenly;
+  /* width: 800px; */
+  margin-left: 50px;
+  margin-top: 50px;
+  align-items: center;
+}
+
+.div1 {
+  display: flex;
+  flex-direction: column;
+  width: 500px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+  height: 330px;
+}
+
+.div1 h1 {
+  color: red;
+  font-size: 24px;
+  margin-bottom: 10px;
+  margin-top: -10px;
+}
+
+.div1 p {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+.div1 h4 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+/* Image section */
+.images {
+  width: 500px;
+  height: 300px;
+  background-image: url("https://www.educategirls.ngo/wp-content/themes/egindia/static/images/img-1.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 10px;
+}
+
+.second {
+  text-align: center;
+  margin: 32px 0 16px;
+}
+
+.second {
+  font-size: 22px;
+  color: #0b0b0b;
+}
+
+.main2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  width: 80%;
+  height: 80%;
+  /* background-color: blue;  */
+  margin: auto;
+}
+
+.main2 h3 {
+  color: black;
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+.images {
+  /* background-image: url(https://www.educategirls.ngo/wp-content/themes/egindia/static/images/img-1.jpg);
+  background-size: cover;
+  background-repeat: no-repeat; */
+  height: 300px;
+  width: 400px;
+}
+
+.location1 h3,
+.location2 h3,
+.location3 h3,
+.location4 h3,
+.location5 h3,
+.location6 h3 {
+  color: red;
+  font-size: 30px;
+}
+
+.location1,
+.location2,
+.location3,
+.location4,
+.location5,
+.location6 {
+  background-color: white;
+  width: 330px;
+  height: 220px;
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  margin-top: 30px;
+}
+
+.location1 p,
+.location2 p,
+.location3 p,
+.location4 p,
+.location5 p,
+.location6 p {
+  color: black;
+  font-size: 18px;
+}
+/* donate */
+.help {
+  background-color: red;
+  height: 130px;
+  padding: 30px;
+  padding-left: 60px;
+  padding-right: 60px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+}
+.help p {
+  font-size: 30px;
+  font-weight: bold;
+}
+.donet-button {
+  height: 50px;
+}
+.donet-button button {
+  width: 180px;
+  height: 50px;
+  border-radius: 5px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* footer */
+.logo-footer {
+  width: 200px;
+  height: 160px;
+  background-color: white;
+  border-radius: 20px;
+}
+.logo-footer img {
+  width: 200px;
+  height: 160px;
+  mix-blend-mode: multiply;
+}
+.main-footer {
+  display: flex;
+  justify-content: space-around;
+}
+footer {
+  background-color: rgb(29, 29, 53);
+  height: 100%;
+  padding-top: 50px;
+  padding-bottom: 20px;
+  /* margin-top: 50px; */
+}
+footer p {
+  color: white;
+  font-size: 22px;
+}
+.quick-links li,
+a {
+  list-style-type: none;
+  color: rgba(255, 255, 255, 0.641);
+  text-decoration: none;
+}
+.updates {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.updates input {
+  width: 400px;
+  height: 40px;
+  border-radius: 5px;
+  padding: 20px;
+}
+.donet-button1 {
+  width: 200px;
+  height: 40px;
+  font-size: 22px;
+  border-radius: 5px;
+  background-color: red;
+  border: none;
+}
+.icons {
+  width: 300px;
+  margin: auto;
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.icons i {
+  font-size: 25px;
+  text-align: center;
+  color: black;
+}
+.links {
+  width: 310px;
+  margin: auto;
+  text-align: center;
+}
+.links a {
+  text-decoration: none;
+  color: rgba(255, 0, 0, 0.54);
+}
+.last-line {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.555);
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .background {
+    height: 200px;
+    padding-top: 70px;
+    padding-left: 20px;
+    font-size: 24px;
+  }
+
+  .main {
+    width: 380px;
+    margin-left: 12px;
+    justify-content: center;
+  }
+
+  /* .main2 {
+      flex-direction: column;
+      padding: 10px;
+      justify-content: center;
+    } */
+
+  /* .div1 {
+      width: 320px;
+      background-color: blueviolet;
+    }   */
+  .main {
+    flex-direction: column;
+    width: 380px;
+    margin-left: 10px;
+    gap: 20px;
+  }
+
+  .div1 {
+    width: 360px;
+  }
+
+  .images {
+    width: 380px;
+    height: 260px;
+  }
+  .main2 {
+    height: max-content;
+    width: 380px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .logo-footer {
+    display: none;
+  }
+  .main-footer {
+    width: 300px;
+    flex-direction: column;
+    margin: auto;
+    gap: 20px;
+  }
+  .updates input {
+    width: 290px;
+    height: 40px;
+    border-radius: 5px;
+    padding: 20px;
+  }
+
+  .help {
+    flex-direction: column;
+    padding: 10px;
+    text-align: center;
+  }
+  .help p {
+    font-size: 20px;
+  }
+}
